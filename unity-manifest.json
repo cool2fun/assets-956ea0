@@ -1,0 +1,79 @@
+{
+  "version": 2,
+  "game": "madalin-stunt-cars-2",
+  "generatedAt": "2026-07-13T06:27:55.207Z",
+  "chunkSize": 19922944,
+  "assets": {
+    "data.unityweb": {
+      "kind": "data",
+      "mime": "application/octet-stream",
+      "size": 50864575,
+      "sha256": "48d337f50483365c7877c62e868d601440bd60e800b96b6ec5afd5137717fc47",
+      "sourceCompression": "brotli",
+      "chunks": [
+        {
+          "path": "_unity_chunks/data-48d337f50483365c/part-000.bin",
+          "size": 19922944,
+          "sha256": "f352a72e46dfc4ad8181e4065e114e58c4e16955bec879332f386c3a76b74e4d"
+        },
+        {
+          "path": "_unity_chunks/data-48d337f50483365c/part-001.bin",
+          "size": 19922944,
+          "sha256": "89b7fb5749460a9988d0db03eae8b56398231c33066c51ff6ad74286614ce017"
+        },
+        {
+          "path": "_unity_chunks/data-48d337f50483365c/part-002.bin",
+          "size": 11018687,
+          "sha256": "c0d5b24bceae655dddd71576954253045214e53c260a442a80eefd58d1e76f37"
+        }
+      ]
+    },
+    "asmCode.unityweb": {
+      "kind": "framework",
+      "mime": "application/javascript; charset=utf-8",
+      "size": 35412992,
+      "sha256": "8e85481f36e6e05b876837a8c47781914658fa8426c69df7e8adfa1c21c42dd8",
+      "sourceCompression": "brotli",
+      "chunks": [
+        {
+          "path": "_unity_chunks/framework-8e85481f36e6e05b/part-000.bin",
+          "size": 19922944,
+          "sha256": "5440d04f735e2b66889176c1280dd95cb4e6243acffe6e75633972699d735ff1"
+        },
+        {
+          "path": "_unity_chunks/framework-8e85481f36e6e05b/part-001.bin",
+          "size": 15490048,
+          "sha256": "aa5dd3350a89aee25000a07ef288229056b6bc7090cade87c73a367583107112"
+        }
+      ]
+    },
+    "asmFramework.unityweb": {
+      "kind": "framework",
+      "mime": "application/javascript; charset=utf-8",
+      "size": 463124,
+      "sha256": "e98672d5e10f162390c582b87f1837f943d959fb76bc75ff64d710ef85c5e5e3",
+      "sourceCompression": "brotli",
+      "chunks": [
+        {
+          "path": "_unity_chunks/framework-e98672d5e10f1623/part-000.bin",
+          "size": 463124,
+          "sha256": "e98672d5e10f162390c582b87f1837f943d959fb76bc75ff64d710ef85c5e5e3"
+        }
+      ]
+    },
+    "asmMemory.unityweb": {
+      "kind": "memory",
+      "mime": "application/octet-stream",
+      "size": 2146342,
+      "sha256": "087588faba593eb0b7c784a55f515294ad7be1c2e431a47c1b9748b510b0a929",
+      "sourceCompression": "brotli",
+      "chunks": [
+        {
+          "path": "_unity_chunks/memory-087588faba593eb0/part-000.bin",
+          "size": 2146342,
+          "sha256": "087588faba593eb0b7c784a55f515294ad7be1c2e431a47c1b9748b510b0a929"
+        }
+      ]
+    }
+  }
+}
